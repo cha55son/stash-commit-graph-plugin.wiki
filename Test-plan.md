@@ -58,4 +58,4 @@ git push --tags
         - [ ] Once data is loaded you should see new rows in the commit table as well as the graph.
             - [ ] Ensure the graph loads the commit dots/routes/labels properly, and they function as well.
             - [ ] The graph should resize itself to accomodate the new width of the graph.
-
+        - [ ] Once you hit the end of the commits you should see `No more history`.
