@@ -32,6 +32,7 @@ git push --tags
         - [ ] JIRA ticket link parsing?, etc.
     - `Commit Date` column
         - [ ] The commit date should be in the form `02 Feb 2011` and should match the commit's date.
+    - [ ] Ensure merge rows are slightly dimmed and comtain a `M` next to the commit hash.
 
 2. Commit graph
     - [ ] Hovering over the graph should highlight that commit's row with a light grey.
@@ -59,3 +60,10 @@ git push --tags
             - [ ] Ensure the graph loads the commit dots/routes/labels properly, and they function as well.
             - [ ] The graph should resize itself to accomodate the new width of the graph.
         - [ ] Once you hit the end of the commits you should see `No more history`.
+    - Merging branches
+        - Creating/merging a PR
+            - [ ] Create a branch and ensure the network looks as expected.
+            - [ ] Create the PR into master and ensure the network looks as expected.
+            - [ ] Merge the PR without deleting the branch and ensure the network looks as expected.
+            - [ ] Ensure there are no `Automatic commits` due to the PR being merged.
+
