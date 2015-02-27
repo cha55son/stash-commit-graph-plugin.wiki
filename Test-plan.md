@@ -66,4 +66,6 @@ git push --tags
             - [ ] Create the PR into master and ensure the network looks as expected.
             - [ ] Merge the PR without deleting the branch and ensure the network looks as expected.
             - [ ] Ensure there are no `Automatic commits` due to the PR being merged.
+    - Anonymous users
+        - [ ] Set a repo as public and ensure a non-logged in user can view the graph.
 
